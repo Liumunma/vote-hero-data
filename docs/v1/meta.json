@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-11-29T08:02:34+08:00",
+ "updatedAt": "2026-11-29T11:25:08+08:00",
  "mode": "final",
  "pollInterval": 3600,
  "electionDay": "2026-11-28",
@@ -12,9 +12,9 @@
  "notice": "投票勇者不做民調與選情預測；戰報整理自公開新聞，開票以中選會公告為準。",
  "files": {
   "candidates": "9f032565e77d",
-  "sentiment": "9296dae899ed",
-  "forecast": "9296dae899ed",
-  "events": "76925c025c83",
-  "results": "91887c08505f"
+  "sentiment": "ae942105d6ff",
+  "forecast": "ae942105d6ff",
+  "events": "4190f976b08c",
+  "results": "db195c1fa416"
  }
 }
